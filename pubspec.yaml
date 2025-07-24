@@ -1,0 +1,46 @@
+name: betting_tips_pro
+description: Premium Betting Tips & Analysis App
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP requests
+  http: ^1.1.0
+  
+  # HTML parsing
+  html: ^0.15.4
+  
+  # Date formatting
+  intl: ^0.18.1
+  
+  # Sharing functionality
+  share_plus: ^7.2.2
+  
+  # URL launcher
+  url_launcher: ^6.2.2
+  
+  # Local storage
+  shared_preferences: ^2.2.2
+  
+  # Google Mobile Ads
+  google_mobile_ads: ^4.0.0
+  
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
