@@ -1,0 +1,15 @@
+flutter_native_splash:
+  color: "#00391C"
+  image: assets/images/splash.png
+  android: true
+  ios: true
+  web: false
+
+  android_12:
+    color: "#00391C"
+    image: assets/images/splash.png
+
+  # Add this part 👇
+  fullscreen: true
+  android_gravity: fill   # Options: center, fill, fitXY, top, bottom, etc.
+  ios_content_mode: scaleAspectFill

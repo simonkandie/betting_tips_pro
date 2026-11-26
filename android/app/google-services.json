@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "690798834096",
+    "project_id": "betting-tips-pro-eb5cb",
+    "storage_bucket": "betting-tips-pro-eb5cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690798834096:android:46a8c6712f92d2b46ae675",
+        "android_client_info": {
+          "package_name": "com.samkan.bettingtips_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxR14tYJBhpdkw9OXe5PfTL_yxumbQ20k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690798834096:android:91ec9fefa85078386ae675",
+        "android_client_info": {
+          "package_name": "com.samkanltd.bettingtips_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxR14tYJBhpdkw9OXe5PfTL_yxumbQ20k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
