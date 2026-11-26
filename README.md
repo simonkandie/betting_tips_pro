@@ -1,30 +1,19 @@
 # Betting Tips Pro
 
-## Supabase setup
+Betting Tips Pro is a Flutter application for displaying football betting predictions.
 
-The Flutter app reads predictions from the public `tips` table using the
-Supabase publishable key. It never uses the backend secret/service-role key.
+## Supabase Setup
 
-1. Copy `supabase_config.json.example` to `supabase_config.json` and set
-   `SUPABASE_PUBLISHABLE_KEY` to your project's publishable key. The file is
-   git-ignored.
-2. Select **Kandie (Supabase)** in VS Code's Run and Debug panel to debug. The
-   local `.vscode/launch.json` passes the publishable key as a Dart define.
-3. Run from a terminal with
-   `flutter run --dart-define-from-file=supabase_config.json`.
-4. Build Android release with
-   `flutter build apk --release --dart-define-from-file=supabase_config.json`.
+The Flutter app reads predictions from the public `tips` table using the Supabase publishable key. It never uses the backend secret/service-role key.
 
-The app caches category pages in memory for five minutes. Refreshing a category
-explicitly invalidates the cache and requests the latest records.
+1. Copy `supabase_config.json.example` to `supabase_config.json`.
+2. Set `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` to your project values.
+3. The local configuration file is git-ignored and should not be committed.
+4. Select **Kandie (Supabase)** in VS Code Run and Debug.
+5. Alternatively, run `flutter run --dart-define-from-file=supabase_config.json`.
 
-## Getting Started
+## Backend
 
-Flutter documentation:
+The Node.js backend is located in `bettingtips-backend/`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Install dependencies with `npm install`, configure the backend `.env` file, then start it using `npm start`.
