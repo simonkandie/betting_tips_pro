@@ -1,0 +1,17 @@
+name: Email Notification Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notification-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate controlled test failure
+        run: |
+          echo "Testing GitHub Actions failure notifications."
+          exit 1
